@@ -13,13 +13,13 @@ ________
 
 ![DiagramadeCasosdeUso.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Diagramas%26Modelos/DiagramadeCasosdeUso.png)
 ________
-##2. Descrição dos Casos de Uso##
+## 2. Descrição dos Casos de Uso ##
 ________
 
-##2.1 Descrição dos Casos de Uso do Cliente##
+## 2.1 Descrição dos Casos de Uso do Cliente ##
 ________
 
-###< Visualizar dados pessoais >###
+### < Visualizar dados pessoais > ###
 
 |  |  |
 |--|--|
@@ -37,7 +37,7 @@ ________
 |**Fluxos de exceção**|
 | | 2) A- O Sistema identifica que o tempo da sessão expirou. O Sistema deve então informar ao Cliente e retornar à página de Login.|
 
-###< Gerir dados pessoais >###
+### < Gerir dados pessoais > ###
 
 |  |  |
 |--|--|
@@ -58,7 +58,7 @@ ________
 |**Fluxos de exceção**|
 | | 5) A- O Sistema constata que foi inserido caractere especial em campo numérico. O Sistema deve então informar a inconsistência nos dados e solicitar ao Operador que o mesmo forneça informações válidas.|
 
-###< Gerar gráfico de seus custos >
+### < Gerar gráfico de seus custos > ###
 
 |  |  |
 |--|--|
@@ -79,7 +79,7 @@ ________
 | | 1) A- Em qualquer momento o cliente pode cancelar a operação. |
 | | 3) A- O Cliente seleciona o “mês” e” ano” que não corresponde a nenhuma conta. O Sistema deve então solicitar que o Cliente selecione o período correto.|
 
-###< Visualizar ligações  >
+###< Visualizar ligações  > ###
 
 |  |  |
 |--|--|
@@ -97,9 +97,9 @@ ________
 | | 1) A- Em qualquer momento o cliente pode cancelar a operação. |
 | | 2) A- Em qualquer momento o cliente pode ordenar a lista de acordo com os filtros.|
 
-##2.1 Descrição dos Casos de Uso do Operador##
+## 2.1 Descrição dos Casos de Uso do Operador ##
 
-###<Autenticar-se ao sistema>###
+### <Autenticar-se ao sistema> ###
 
 ![loginOperador.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Login%20Operador/loginOperador.png)
 
@@ -123,7 +123,7 @@ ________
 | | 2) A- O Operador fornece as credenciais, o sistema verifica que são inválidas e exibe uma mensagem de erro, e assim solicita que as insira novamente.|
 | | 3) A- O Sistema processa as informações fornecidas e não encontra resultados compatíveis. O Sistema deve retornar ao estado anterior, e então informar ao Operador e solicitar que insira informações válidas.|
 
-###<Importar Dados Cadastrais de Clientes>###
+### <Importar Dados Cadastrais de Clientes> ###
 
 |  |  |
 |--|--|
@@ -155,7 +155,8 @@ ________
 |**T4**|![HomeOperador-FeedbackImportacao.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-FeedbackImportacao.png)|
 |**T5**|![HomeOperador-SelectCancelar.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-SelectCancelar.png)|
 
-###<Importar ligações>###
+### <Importar ligações> ###
+
 |  |  |
 |--|--|
 |**Identificador**| UC07 |
@@ -169,19 +170,19 @@ ________
 | | 3) O Operador seleciona um **arquivo** e seleciona o botão **enviar** (Ref:. **Tela TPAI**).|
 | | 4) O Sistema inclui os dados do arquivo em sua base de dados e exibe o **status** da operação (Ref:. **Tela TPF**).|
 |**Telas**|
-|**TPI**|![TPI.png](https://bitbucket.org/repo/o8pAao/images/1513169074-TPI.png)|
-|**TPAI**|![TPAI.png](https://bitbucket.org/repo/o8pAao/images/2572003518-TPAI.png)![TPAI.png]
-|**TPF**|![TPF.png](https://bitbucket.org/repo/o8pAao/images/3780744702-TPF.png)|
+|**TPI**|![TPI.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Liga%C3%A7%C3%B5es/TPI.png)|
+|**TPAI**|![TPAI.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Liga%C3%A7%C3%B5es/TPAI.png)
+|**TPF**|![TPF.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Liga%C3%A7%C3%B5es/TPF.png)|
 |**Fluxos alternativos**|
 | | 2.A.1) O Caixa a qualquer momento **cancela** a importação clicando no **botão Cancelar** (Ref:. **Tela TPAI**).|
 | | 2.A.2) O Sistema volta para o estado inicial (Ref:. **Tela TI**).
 |**Telas**|
-|**TPI**|![TPAI.png](https://bitbucket.org/repo/o8pAao/images/855107948-TPAI.png)|
-|**TI**|![TI.png](https://bitbucket.org/repo/o8pAao/images/1028350464-TI.png)|
+|**TPI**|![TPAI.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Liga%C3%A7%C3%B5es/TPAI.png)|
+|**TI**|![TI.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Liga%C3%A7%C3%B5es/TI.png)|
 |**Fluxos de exceção**|
 |** N/S **|
 
-###<Gerar Contas Telefônicas>###
+### <Gerar Contas Telefônicas> ###
 
 |  |  |
 |--|--|
@@ -211,7 +212,7 @@ ________
 |**T5**|![Gerar Conta Telefônica Dados Inválidos.png](https://bitbucket.org/repo/o8pAao/images/3650513775-Gerar%20Conta%20Telef%C3%B4nica%20Dados%20Inv%C3%A1lidos.png)|
 |**T6**|![Gerar Conta Telefônica Data Inválida.png](https://bitbucket.org/repo/o8pAao/images/849128548-Gerar%20Conta%20Telef%C3%B4nica%20Data%20Inv%C3%A1lida.png)|
 
-###<Gerar Gráfico de Custo Mensal>###
+### <Gerar Gráfico de Custo Mensal> ###
 
 |  |  |
 |--|--|
@@ -228,7 +229,7 @@ ________
 | | 1) O Operador informa dados incorretos sobre o Cliente, o sistema deve então informar se os registros não constam na base de dados.|
 | | 2) O operador informa um período inválido, o sistema verifica o período e informa que é inválido. E solicita que o Operador informe um período válido.|
 
-###<Visualizar Dados de Clientes>###
+### <Visualizar Dados de Clientes> ###
 
 |  |  |
 |--|--|
@@ -247,7 +248,8 @@ ________
 |**Fluxos de exceção**|
 | | 2) A- O Operador informa dados que não constam na base de dados, o Sistema deve então informar ao Operador que os dados são inválidos.|
 
-###<Atualizar taxas>###
+### <Atualizar taxas> ###
+
 |  |  |
 |--|--|
 |**Identificador**| UC11 |
@@ -286,7 +288,7 @@ ________
 |**6.D.1**|O Sistema processa as informações e percebe conflitos na taxa|
 ||![Erro.png](https://bitbucket.org/repo/o8pAao/images/673570617-Erro.png)|  
 
-###< Buscar dados de clientes >###
+### < Buscar dados de clientes > ###
 |  |  |
 |--|--|
 |**Identificador**| UC12 |
