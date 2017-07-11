@@ -22,8 +22,8 @@ ______
 
 [Diagrama de Classes Preliminar](https://github.com/GuilhermeCCamargo/RPIII/wiki/Diagrama-de-Classes-Preliminar)
 
-[Modelo de Domínio](link)
+[Modelo de Domínio](https://github.com/GuilhermeCCamargo/RPIII/wiki/Modelo-de-Dom%C3%ADnio)
 
-[Diagrama Arquitetural](link)
+[Diagrama Arquitetural](https://github.com/GuilhermeCCamargo/RPIII/wiki/Modelo-Arquitetural)
 
 [Modelo Conceitual de Dados](link)
