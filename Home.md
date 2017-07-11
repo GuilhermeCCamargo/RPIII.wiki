@@ -1,7 +1,6 @@
-# RP III Grupo 2 - Sistema de Chamadas Telefônicas #
+# RP III - Sistema de Chamadas Telefônicas #
 
 
-##**Integrantes**:  Raul Lessa, Igor Oliveira, Guilherme Camargo ##
 
 ______
 
