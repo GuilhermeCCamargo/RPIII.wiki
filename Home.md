@@ -20,7 +20,7 @@ ______
 
 ## Marco 2 ##
 
-[Diagrama de Classes Preliminar](link)
+[Diagrama de Classes Preliminar](https://github.com/GuilhermeCCamargo/RPIII/wiki/Diagrama-de-Classes-Preliminar)
 
 [Modelo de Domínio](link)
 
