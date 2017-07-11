@@ -21,7 +21,7 @@ ________
 |12/03/2017|Guilherme Camargo|0.3|Inclusão da Visão Geral do Problema|
 |13/03/2017|Raul Lessa|0.4|Escopo finalizado|
 |27/03/2017|Raul Lessa|0.5|Adição do glossário e das ferramentas que serão utilizadas|
-|11/07/2017|Guilherme Camargo|***Trabalho foi desenvolvido em JAVA(Swing)|
+|11/07/2017|Guilherme Camargo|***Trabalho foi desenvolvido em JAVA(Swing)***|
 ________
 
 ## 1. Introdução ##
