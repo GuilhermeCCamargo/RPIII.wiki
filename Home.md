@@ -14,9 +14,7 @@ ______
 
 [Documento de Requisitos](https://github.com/GuilhermeCCamargo/RPIII/wiki/Documentos-de-Requisitos)
 
-[Documento de Casos de Uso](link)
-
-[Exemplo de leitor de arquivo .CSV em java](link)
+[Documento de Casos de Uso](https://github.com/GuilhermeCCamargo/RPIII/wiki/Documento-de-Casos-de-Uso)
 
 ______
 
