@@ -149,11 +149,11 @@ ________
 | | 5) B- O Sistema processa o arquivo e encontra caracteres especiais não esperados. O Sistema deve então informar ao Operador sobre o erro e solicitar que o mesmo forneça um arquivo válido.|
 | | 6) A- Durante a importação dos dados o SGBD escolhido tem um formato de data definido e o encontrado no arquivo difere deste, o Sistema deve então informar o erro e retornar ao estado anterior.| 
 |**Telas**|
-|**T1**|![Home.png](https://bitbucket.org/repo/o8pAao/images/38756680-Home.png)|
-|**T2**|![Importar Cliente.png](https://bitbucket.org/repo/o8pAao/images/3387917927-Importar%20Cliente.png)|
-|**T3**|![Importar Cliente Seleciona.png](https://bitbucket.org/repo/o8pAao/images/1783086845-Importar%20Cliente%20Seleciona.png)|
-|**T4**|![Importar Cliente Status.png](https://bitbucket.org/repo/o8pAao/images/2010933694-Importar%20Cliente%20Status.png)|
-|**T5**|![Importar Cliente Cancelar.png](https://bitbucket.org/repo/o8pAao/images/1735612289-Importar%20Cliente%20Cancelar.png)|
+|**T1**|![HomeOperador.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador.png)|
+|**T2**|![HomeOperador-SelectImportacao.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-SelectImportacao.png)|
+|**T3**|![HomeOperador-SelectArquivo.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-SelectArquivo.png)|
+|**T4**|![HomeOperador-FeedbackImportacao.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-FeedbackImportacao.png)|
+|**T5**|![HomeOperador-SelectCancelar.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-SelectCancelar.png)|
 
 ###<Importar ligações>###
 |  |  |
@@ -204,7 +204,7 @@ ________
 | | 6) A- O sistema constata que o período informado é inválido, e solicita ao Operador que informe um período válido.(Ref:. **Tela T6**)|
 | | 5) A- O sistema que as informações fornecidas pelo Operador não constam na base de dados, então informa ao Operador sobre a invalidade dos dados e solicita que o Operador forneça informações válidas.(Ref:. **Tela T5**)|
 |**Telas**|
-|**T1**|![Gera Conta Seleciona.png](https://bitbucket.org/repo/o8pAao/images/2714004830-Gera%20Conta%20Seleciona.png)|
+|**T1**|![HomeOperador-SelectFinanceiro.png](https://github.com/GuilhermeCCamargo/RPIII/blob/master/Engenharia/Wireframes/Importar%20Clientes/HomeOperador-SelectFinanceiro.png)|
 |**T2**|![Gerar Conta Telefônica Informe cliente.png](https://bitbucket.org/repo/o8pAao/images/4050607679-Gerar%20Conta%20Telef%C3%B4nica%20Informe%20cliente.png)|
 |**T3**|![Gerar Conta Telefônica Informe Data .png](https://bitbucket.org/repo/o8pAao/images/3324947299-Gerar%20Conta%20Telef%C3%B4nica%20Informe%20Data%20.png)|
 |**T4**|![Gerar Conta Telefônica Sucesso.png](https://bitbucket.org/repo/o8pAao/images/254024323-Gerar%20Conta%20Telef%C3%B4nica%20Sucesso.png)|
